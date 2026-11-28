@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "F:\Jarvis\jarvis.py", line 98, in <module>
+    main()
+  File "F:\Jarvis\jarvis.py", line 77, in main
+    heard = listen()
+            ^^^^^^^^
+  File "F:\Jarvis\jarvis.py", line 30, in listen
+    audio = recognizer.listen(source, timeout=5, phrase_time_limit=8)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Jarvis\venv\Lib\site-packages\speech_recognition\__init__.py", line 462, in listen
+    for a in result:
+             ^^^^^^
+  File "F:\Jarvis\venv\Lib\site-packages\speech_recognition\__init__.py", line 532, in _listen
+    buffer = source.stream.read(source.CHUNK)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Jarvis\venv\Lib\site-packages\speech_recognition\__init__.py", line 193, in read
+    return self.pyaudio_stream.read(size, exception_on_overflow=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Jarvis\venv\Lib\site-packages\pyaudio\__init__.py", line 570, in read
+    return pa.read_stream(self._stream, num_frames,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
